@@ -1,0 +1,106 @@
+/* Estilos exclusivos da pagina Nossa missao */
+
+.conteudo-flexivel {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  margin: 0;
+}
+
+.bloco-historia {
+  margin: 12px;
+  border-radius: 10px;
+}
+
+.bloco-historia {
+  width: 100%;
+  max-width: 920px;
+  overflow: hidden;
+  border: 1px solid #dce5dd;
+  background: #ffffff;
+}
+
+.foto-missao {
+  margin: 0;
+}
+
+.foto-missao img {
+  display: block;
+  width: 100%;
+  height: 310px;
+  object-fit: cover;
+}
+
+.foto-missao figcaption {
+  padding: 8px 18px;
+  background: #123c28;
+  color: #ffffff;
+  font-size: 12px;
+}
+
+.texto-historia {
+  padding: 32px;
+  text-align: center;
+}
+
+.texto-historia h2,
+.cabecalho-valores h2 {
+  margin: 0 0 18px;
+  font-size: 30px;
+}
+
+.texto-historia p {
+  max-width: 720px;
+  margin-left: auto;
+  margin-right: auto;
+  color: #647168;
+}
+
+.secao-valores {
+  margin-top: 65px;
+}
+
+.cabecalho-valores {
+  max-width: 620px;
+}
+
+.valores {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 25px -8px 0;
+}
+
+.valor {
+  width: 31%;
+  min-width: 230px;
+  margin: 8px;
+  padding: 28px;
+  border: 1px solid #dce5dd;
+  border-top: 4px solid #53b86b;
+  border-radius: 8px;
+  background: #f6f8f5;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.valor:hover {
+  border-color: #53b86b;
+  transform: translateY(-4px);
+}
+
+.numero-valor {
+  color: #15803d;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.valor h3 {
+  margin: 22px 0 8px;
+  font-size: 21px;
+}
+
+.valor p {
+  margin: 0;
+  color: #647168;
+  font-size: 14px;
+}
+

@@ -1,0 +1,274 @@
+/* Estilos usados em todas as paginas */
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #ffffff;
+  color: #17251d;
+  font-family: Arial, Helvetica, sans-serif;
+  line-height: 1.5;
+  overflow-wrap: break-word;
+}
+
+img {
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  transition: color 0.2s, opacity 0.2s, transform 0.2s;
+}
+
+a:hover {
+  opacity: 0.8;
+}
+
+button {
+  transition: background 0.2s, color 0.2s, border-color 0.2s, transform 0.2s;
+}
+
+button:hover {
+  background: #15803d;
+  color: #ffffff;
+  border-color: #15803d;
+  transform: translateY(-2px);
+}
+
+#navbar {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: #ffffff;
+  border-bottom: 1px solid #dce5dd;
+}
+
+.navegacao-interna {
+  width: 90%;
+  max-width: 1120px;
+  min-height: 72px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.logo-navegacao img {
+  display: block;
+  width: 119px;
+  height: 54px;
+  object-fit: contain;
+}
+
+.logo-navegacao {
+  flex: 0 0 auto;
+}
+
+.acoes-navegacao,
+.links-navegacao {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.acoes-navegacao {
+  flex: 1 1 600px;
+  min-width: 0;
+  justify-content: flex-end;
+}
+
+.links-navegacao {
+  flex: 1 1 500px;
+  justify-content: center;
+}
+
+.links-navegacao a {
+  margin: 6px 10px;
+  font-size: 14px;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.links-navegacao a:hover,
+.links-navegacao .ativo {
+  color: #15803d;
+}
+
+.links-navegacao .chamada-navegacao {
+  padding: 10px 15px;
+  background: #15803d;
+  color: #ffffff;
+  border-radius: 4px;
+}
+
+.links-navegacao .chamada-navegacao:hover {
+  background: #0f6d34;
+  opacity: 1;
+  transform: translateY(-2px);
+}
+
+.sobrelinha {
+  margin: 0 0 9px;
+  color: #15803d;
+  font-size: 12px;
+  font-weight: bold;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+}
+
+.cabecalho-pagina {
+  padding: 80px 5%;
+  background: #eff7f0;
+  border-bottom: 1px solid #dce5dd;
+}
+
+.cabecalho-pagina > div,
+.conteudo-pagina {
+  width: 90%;
+  max-width: 1120px;
+  margin: auto;
+}
+
+.cabecalho-pagina h1 {
+  max-width: 760px;
+  margin: 0 0 16px;
+  font-size: 42px;
+  line-height: 1.1;
+}
+
+.cabecalho-pagina p:last-child {
+  max-width: 650px;
+  margin: 0;
+  color: #647168;
+  font-size: 17px;
+}
+
+.conteudo-pagina {
+  min-height: 430px;
+  padding: 70px 0;
+}
+
+.rodape-site {
+  padding: 50px 5% 0;
+  background: #123c28;
+  color: #ffffff;
+}
+
+.rodape-interno {
+  width: 90%;
+  max-width: 1120px;
+  margin: auto;
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+
+.rodape-interno > div,
+.rodape-interno > nav {
+  flex: 1 1 180px;
+  min-width: 0;
+  margin: 0 15px 25px;
+}
+
+.marca-rodape {
+  max-width: 280px;
+}
+
+.marca-rodape img {
+  width: 126px;
+  height: 58px;
+  padding: 3px;
+  background: #ffffff;
+  border-radius: 4px;
+  object-fit: contain;
+}
+
+.marca-rodape p,
+.rodape-inferior {
+  color: #bdd2c3;
+  font-size: 13px;
+}
+
+.conteudo-rodape h3 {
+  margin: 7px 0 14px;
+  color: #a7d9b2;
+  font-size: 13px;
+  text-transform: uppercase;
+}
+
+.conteudo-rodape > div > a {
+  display: block;
+  margin: 7px 0;
+  color: #e8f3e9;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.links-rodape a {
+  display: block;
+  margin: 7px 0;
+  color: #e8f3e9;
+  font-size: 14px;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.rodape-site a:hover {
+  color: #aaf0ba;
+  text-decoration: underline;
+}
+
+.redes-rodape {
+  display: flex;
+  margin-bottom: 13px;
+}
+
+.redes-rodape a {
+  width: 32px;
+  height: 32px;
+  margin-right: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid #ffffff;
+  border-radius: 50%;
+  transition: background 0.2s;
+}
+
+.redes-rodape a:hover {
+  background: #15803d;
+  text-decoration: none;
+}
+
+.redes-rodape svg {
+  width: 16px;
+  height: 16px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+}
+
+.redes-rodape svg .preenchimento {
+  fill: currentColor;
+  stroke: none;
+}
+
+.rodape-inferior {
+  width: 90%;
+  max-width: 1120px;
+  margin: auto;
+  padding: 16px 0;
+  border-top: 1px solid #ffffff;
+}
+
+.rodape-inferior span {
+  display: block;
+  margin-top: 6px;
+}
+
+

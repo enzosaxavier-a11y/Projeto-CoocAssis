@@ -1,0 +1,41 @@
+/* Estilos exclusivos da pagina de coleta */
+
+.lista-cronograma {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.cartao-cronograma {
+  width: 48%;
+  min-width: 280px;
+  margin: 1%;
+  padding: 23px;
+  border: 1px solid #dce5dd;
+  border-top: 4px solid #53b86b;
+  border-radius: 8px;
+}
+
+.cartao-cronograma h3 {
+  margin: 0 0 8px;
+  color: #15803d;
+}
+
+.cartao-cronograma p {
+  margin: 0;
+  color: #647168;
+  font-size: 14px;
+}
+
+.aviso-cronograma {
+  display: block;
+  margin-top: 20px;
+  padding: 30px;
+  background: #123c28;
+  color: #ffffff;
+}
+
+.aviso-cronograma p {
+  margin: 5px 0 0;
+}
+
+

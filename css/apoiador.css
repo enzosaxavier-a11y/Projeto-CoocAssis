@@ -1,0 +1,80 @@
+/* Estilos exclusivos da pagina Seja apoiador */
+
+.conteudo-flexivel {
+  display: flex;
+  align-items: flex-start;
+  flex-wrap: wrap;
+}
+
+.conteudo-flexivel > div,
+.formulario-contato {
+  flex: 1;
+  min-width: 300px;
+  margin: 0 25px 30px;
+}
+
+.conteudo-flexivel h2 {
+  margin-top: 0;
+}
+
+.lista-informacoes {
+  padding: 0;
+  list-style: none;
+}
+
+.lista-informacoes li {
+  padding: 19px 0;
+  border-top: 1px solid #dce5dd;
+}
+
+.lista-informacoes strong,
+.lista-informacoes span,
+.formulario-contato label {
+  display: block;
+}
+
+.lista-informacoes span {
+  color: #647168;
+  font-size: 14px;
+}
+
+.formulario-contato {
+  padding: 30px;
+  background: #f6f8f5;
+}
+
+.formulario-contato label {
+  margin: 16px 0 5px;
+  font-size: 13px;
+  font-weight: bold;
+}
+
+.formulario-contato input,
+.formulario-contato select,
+.formulario-contato textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #dce5dd;
+  background: #ffffff;
+  font: inherit;
+}
+
+.formulario-contato textarea {
+  min-height: 120px;
+}
+
+.formulario-contato button {
+  margin-top: 20px;
+  padding: 12px 18px;
+  border: 0;
+  background: #15803d;
+  color: #ffffff;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.retorno-formulario {
+  min-height: 20px;
+}
+
+

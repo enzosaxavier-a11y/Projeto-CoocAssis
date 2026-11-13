@@ -1,0 +1,115 @@
+/* Estilos exclusivos da pagina de contato */
+
+.cabecalho-contato {
+  max-width: 650px;
+}
+
+.lista-contatos-sociais {
+  display: flex;
+  flex-wrap: wrap;
+  margin-top: 35px;
+  font-style: normal;
+}
+
+.contato-social {
+  width: 31%;
+  min-width: 250px;
+  min-height: 185px;
+  margin: 1%;
+  padding: 26px;
+  display: flex;
+  align-items: flex-start;
+  border: 1px solid #dce5dd;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #17251d;
+  text-decoration: none;
+  transition: transform 0.2s, border-color 0.2s;
+}
+
+.contato-social:hover {
+  border-color: #53b86b;
+  opacity: 1;
+  transform: translateY(-4px);
+}
+
+.icone-social {
+  min-width: 40px;
+  height: 40px;
+  margin-right: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background: #123c28;
+  color: #ffffff;
+  font-weight: bold;
+}
+
+.icone-social svg {
+  width: 21px;
+  height: 21px;
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 2;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+.icone-social .ponto-icone {
+  fill: currentColor;
+  stroke: none;
+}
+
+.cartao-facebook .icone-social svg {
+  fill: currentColor;
+  stroke: none;
+}
+
+.cartao-facebook .icone-social {
+  background: #1877f2;
+}
+
+.cartao-instagram .icone-social {
+  background: #b52f78;
+}
+
+.contato-social small {
+  color: #647168;
+  font-size: 11px;
+  text-transform: uppercase;
+}
+
+.contato-social h3 {
+  margin: 8px 0 2px;
+}
+
+.contato-social p {
+  margin: 0;
+  color: #647168;
+  font-size: 14px;
+}
+
+.contato-social b {
+  margin-left: auto;
+  color: #15803d;
+}
+
+.aviso-visita {
+  margin-top: 24px;
+  padding: 21px 24px;
+  display: flex;
+  flex-wrap: wrap;
+  background: #123c28;
+  color: #ffffff;
+}
+
+.aviso-visita strong {
+  margin-right: 18px;
+}
+
+.aviso-visita span {
+  color: #c5dfcb;
+}
+
+
